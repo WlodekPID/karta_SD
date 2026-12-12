@@ -1,0 +1,9 @@
+.program sdio_tx
+.side_set 1
+.wrap_target
+loop:
+    out pins, 4 side 0 [1]
+    nop side 1
+    jmp x-- loop side 0
+    irq wait 0 side 0
+.wrap
